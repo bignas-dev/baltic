@@ -7,6 +7,8 @@ Task 1, Task 2 and Bonus 1.
 ## Quick Start
 
 ```console
+git clone https://github.com/bignas-dev/baltic
+cd baltic/
 go build -o exec .
 printf "25\n0.52\n2024-01-01\n2024-01-31\n" | ./exec
 ```
